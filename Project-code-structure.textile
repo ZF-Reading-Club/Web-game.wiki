@@ -1,3 +1,7 @@
+• Project initial dir structure as proposed by @TommyUnreal
+• When adding new code, stick to proposed structure bellow.
+
+
 <pre>
 /
 ├── .github/workflows/      # CI/CD, including deployment to home server.
@@ -18,12 +22,12 @@
 │   ├── config/
 │   │   ├── dev.py          # Development settings (debug mode, local DB).
 │   │   └── prod.py         # Production settings (logging, home server DB).
-│   └── game_logic/        # Turns + game loop (resolving player actions, calculating score etc.)
-├── models/             # Database models (database represenatation in Python, if needed). TBD - maybe move from here.
+│   └── game_logic/         # Turns + game loop (resolving player actions, calculating score etc.)
+├── models/                 # Database models (database represenatation in Python, if needed). TBD - maybe move from here.
 │   └── player/               
 ├── database/
 │   ├── migrations/         # Database migrations (DB shema - adding tables, modifying columns, ..).
-│   └──scripts/            # DB initialization scripts.
+│   └──scripts/             # DB initialization scripts.
 │       ├── init_dev.sh     # Dev database setup (shell script)
 │       └── init_prod.sh    # Prod database setup (shell script).
 │   
