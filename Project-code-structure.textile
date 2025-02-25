@@ -1,5 +1,7 @@
 • Project initial dir structure as proposed by @TommyUnreal
-• When adding new code, stick to proposed structure bellow.
+• Subject to change during development (very likely)
+
+• <b>When adding new code, stick to proposed structure bellow.<b>
 
 
 <pre>
