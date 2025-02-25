@@ -1,0 +1,6 @@
+<pre>
+/
+├── .github/workflows/      # CI/CD, including deployment to home server.
+├── .pdm/                   # PDM package manager files and virtual environment.
+...
+</pre>
