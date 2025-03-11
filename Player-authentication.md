@@ -1,5 +1,5 @@
 * Authentication currently via the [JWT tokens](https://jwt.io/introduction) stored on client side via a HTTP only cookie.
-### Authentication workflow:
+### Authentication workflow
 
 1. [ Client ]  --->    [ POST /login (include credentials) ] --->    [ Server ]
                    
@@ -10,7 +10,7 @@
 
 * Library used for jwt token handling: [flask_jwt_extended](https://flask-jwt-extended.readthedocs.io/en/stable)
 
-### jwt features:
+### jwt features
 > Stateles (no login data stored on server)
 > Handeled automatically on client side (built-in browser cookie handling)
                       
