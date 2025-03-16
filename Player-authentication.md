@@ -16,5 +16,5 @@
 
 ### jwt TLDR
 * When client sends valid username and password, a jwt token is issued on server side containing the user identity. This token is returned to client in a  response. This response tells the user browser to store the jwt token in a HTTP cookie. On each subsequent request from the cliet to the server, the cookie with jwt token is included in the request header automatically by browser. On server side, the jwt token is validated and if valid, access is granted to requested protected server resource.
-* On server side, the API endpoints to protect needs t
+* On server side, the API endpoints to protect needs to be wrapped with the "@jwt_required" decorator. For such endpoints, valid jwt token present in the request is required. 
                       
