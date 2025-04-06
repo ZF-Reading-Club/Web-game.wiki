@@ -14,3 +14,8 @@ Attack | ✔ | ❌ | ❌ | ✔ | ✔ | ✔ |
 **What is "action amount"?** --- Amount of buildings and territory you want to build/buy.
 
 **Can I build multiply building types in one day?** --- No, only one type is allowed.
+
+Actions Workflow
+![Actions workflow](https://github.com/user-attachments/assets/0d984004-c60e-43ab-bf57-8e910bfc3f64)
+
+
